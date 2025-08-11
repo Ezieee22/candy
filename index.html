@@ -36,7 +36,7 @@
     .subtitle{font-size:clamp(14px,2.2vw,22px);opacity:.8;margin-bottom:28px;text-align:center}
     .gallery{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;max-width:980px}
     figure{width:220px;background:#fafafa;border-radius:12px;padding:12px;box-shadow:0 6px 20px rgba(10,10,10,0.06);margin:0;display:flex;flex-direction:column;align-items:center}
-    .placeholder{width:200px;height:140px;border-radius:8px;background:linear-gradient(135deg,#eee,#f7f7f7);display:flex;align-items:center;justify-content:center;color:#999;font-weight:600}
+    .placeholder{width:vw;height:140px;border-radius:8px;background:linear-gradient(135deg,#eee,#f7f7f7);display:flex;align-items:center;justify-content:center;color:#999;font-weight:600}
     figcaption{margin-top:10px;text-align:center;font-size:14px}
     .gift{margin-top:18px;padding:10px 16px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;font-weight:700;border:none;cursor:pointer;box-shadow:0 8px 28px rgba(255,94,196,0.16)}
     #countdown-screen{position:fixed;inset:0;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:clamp(36px,8vw,100px);z-index:9999}
@@ -44,7 +44,7 @@
   </style>
 </head>
 <body>
-    <audio id="myAudio" controls autoplay >
+    <audio autoplay loop >
   <source src="music.mp3" type="audio/mpeg">
   Your browser does not support the audio element.
 </audio>
@@ -53,8 +53,9 @@
     <canvas class="confetti" id="confetti"></canvas>
     <div class="hero-container">
       <main class="hero">
-        <h1 id="title">Happy Birthday!</h1>
+        <h1 id="title"></h1>
         <div class="subtitle">Wishing you a day filled with joy — click a card for a message</div>
+        <button class="gift" id="openGift">Open Gift</button>
         <div id="letterContainer"></div>
         <div class="gallery">
           <figure>
@@ -70,7 +71,7 @@
             <figcaption>Tap to reveal a message</figcaption>
           </figure>
         </div>
-        <button class="gift" id="openGift">Open Gift</button>
+        
       </main>
     </div>
   </div>
@@ -195,4 +196,3 @@
 
 </body>
 </html>
-
