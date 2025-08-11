@@ -32,11 +32,11 @@
       flex-direction:column;
       align-items:center;
     }
-    h1{font-size:50px;margin:0 0 12px;text-align:center;letter-spacing:2px}
+    h1{font-size:25px;margin:0 0 12px;text-align:center;letter-spacing:2px}
     .subtitle{font-size:clamp(14px,2.2vw,22px);opacity:.8;margin-bottom:28px;text-align:center}
     .gallery{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;max-width:980px}
-    figure{width:220px;background:#fafafa;border-radius:12px;padding:12px;box-shadow:0 6px 20px rgba(10,10,10,0.06);margin:0;display:flex;flex-direction:column;align-items:center}
-    .placeholder{width:vw;height:140px;border-radius:8px;background:linear-gradient(135deg,#eee,#f7f7f7);display:flex;align-items:center;justify-content:center;color:#999;font-weight:600}
+    figure{width:vw;background:#fafafa;border-radius:12px;padding:12px;box-shadow:0 6px 20px rgba(10,10,10,0.06);margin:0;display:flex;flex-direction:column;align-items:center}
+    .placeholder{width:140px;height:140px;border-radius:8px;background:linear-gradient(135deg,#eee,#f7f7f7);display:flex;align-items:center;justify-content:center;color:#999;font-weight:600}
     figcaption{margin-top:10px;text-align:center;font-size:14px}
     .gift{margin-top:18px;padding:10px 16px;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;font-weight:700;border:none;cursor:pointer;box-shadow:0 8px 28px rgba(255,94,196,0.16)}
     #countdown-screen{position:fixed;inset:0;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:clamp(36px,8vw,100px);z-index:9999}
@@ -57,20 +57,7 @@
         <div class="subtitle">Wishing you a day filled with joy — click a card for a message</div>
         <button class="gift" id="openGift">Open Gift</button>
         <div id="letterContainer"></div>
-        <div class="gallery">
-          <figure>
-            <div class="placeholder" data-message="Open for surprise">🎁 Image 1</div>
-            <figcaption>Tap to reveal a message</figcaption>
-          </figure>
-          <figure>
-            <div class="placeholder" data-message="Lots of love">🎈 Image 2</div>
-            <figcaption>Tap to reveal a message</figcaption>
-          </figure>
-          <figure>
-            <div class="placeholder" data-message="Have a blast!">🎉 Image 3</div>
-            <figcaption>Tap to reveal a message</figcaption>
-          </figure>
-        </div>
+        
         
       </main>
     </div>
